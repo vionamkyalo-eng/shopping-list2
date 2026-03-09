@@ -5,3 +5,10 @@ sweets
 popcorns
 chocolate
 juice
+sugar
+cooking oil
+salt
+maize floor
+rice
+pasta
+vegetablesx
