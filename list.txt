@@ -12,3 +12,10 @@ maize floor
 rice
 pasta
 vegetablesx
+soap
+bucket
+detergent
+gloves
+mop
+vim
+harpic
